@@ -1,0 +1,39 @@
+#delete-buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 12px;
+}
+
+#delete-buttons button {
+  margin-right: 10px;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#delete-buttons button:first-child {
+  background-color: var(--color-bg-soft);
+  color: var(--color-text);
+}
+
+#delete-buttons button:first-child:hover {
+  background-color: #d9c49a;
+}
+
+#delete-buttons button:last-child {
+  background-color: #c0392b;
+  color: white;
+}
+
+#delete-buttons button:last-child:hover {
+  background-color: #a93226;
+}
+
+#status-message {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}

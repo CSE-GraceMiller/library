@@ -1,0 +1,37 @@
+#book-dialog-content {
+  position: relative;
+  padding-top: 10px;
+}
+
+#book-dialog #edit-links {
+  position: absolute;
+  top: 0;
+  right: 15px;
+  z-index: 10;
+}
+
+#book-dialog #edit-links a {
+  color: var(--color-primary);
+  text-decoration: none;
+  margin-left: 14px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+#book-dialog #edit-links a:hover {
+  color: var(--color-yellow);
+}
+
+#book-dialog p {
+  margin: 0;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd8ce;
+  color: var(--color-text-soft);
+  text-align: left;
+}
+
+#book-dialog h2 {
+  color: var(--color-primary);
+  margin-bottom: 1.5rem;
+  padding-right: 70px;
+}

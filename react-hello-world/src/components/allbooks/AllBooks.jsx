@@ -44,14 +44,16 @@ const AllBooks = () => {
         {pending && <p>Loading books...</p>}
         {books.map((book) => (
           <AllBookShell
-            key={book._id}
-            title={book.title}
-            author={book.author}
-            description={book.description}
-            src={`${API_BASE_URL}/images/${book.img_name}`}
-            genre={book.genre}
+          key={book._id}
+          _id={book._id}
+          title={book.title}
+          author={book.author}
+          description={book.description}
+          genre={book.genre}
+          available={book.available}
+          img_name={book.img_name}
           />
-        ))}
+          ))}
       </div>
     </div>
   );
